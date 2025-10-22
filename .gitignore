@@ -1,0 +1,20 @@
+.venv/
+dist/
+__pycache__/
+checkpoints/
+wandb/
+datasets/
+results/
+timesfm_jax.egg-info/
+development_setup.md
+# Ignore all CSV files
+*.csv
+
+# Ignore common data file types
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.json
+*.xml
+*.pt
